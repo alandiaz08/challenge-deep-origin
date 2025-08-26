@@ -1,0 +1,14 @@
+{
+  "title": "BMW Pencil",
+  "description": "A fancy pencil with BMW branding",
+  "price": 10.5,
+  "discountPercentage": 2.5,
+  "rating": 4.2,
+  "stock": 25,
+  "brand": "BMW",
+  "category": "stationery",
+  "thumbnail": "https://dummyimage.com/600x400/000/fff.png&text=BMW+Pencil",
+  "images": [
+    "https://dummyimage.com/600x400/000/fff.png&text=BMW+Pencil+1"
+  ]
+}

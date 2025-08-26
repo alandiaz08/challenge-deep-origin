@@ -1,0 +1,19 @@
+{
+  "name": "dummyjson-cypress-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API tests for DummyJSON Product API using Cypress + TypeScript",
+  "license": "MIT",
+  "scripts": {
+    "test": "cypress run --browser chrome --headless",
+    "cy:run": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "@types/node": "^20.11.30",
+    "cypress": "^13.13.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
